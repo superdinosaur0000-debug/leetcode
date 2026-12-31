@@ -6,7 +6,7 @@ void sortColors(int *nums,int numsSize){
         cnt[nums[i]]++;
     }
     int k=0;//下一個填的位子
-    for(int color=0;color<3;color++){ //依序填0,1,2
+    for(int color=0;color<3;color++){//依序放0 1 2
         for(int j=0;j<cnt[color];j++){
             nums[k]=color;
             k++;
