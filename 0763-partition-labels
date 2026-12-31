@@ -1,3 +1,5 @@
+//題目:切字串,一種字只能出現在其中一段,回傳每段長度
+
 int* partitionLabels(char* s, int* returnSize) {  //回傳每段的長度
     int last[26]={0};  ///a到z 26個  最後出現位置
     int len=strlen(s);
