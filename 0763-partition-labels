@@ -18,7 +18,7 @@ int* partitionLabels(char* s, int* returnSize) {  //回傳每段的長度
         if (i==end) {                        // 切在終點
             answer[*returnSize] = end-start+1;  //那一段的長度
             (*returnSize)++;
-            start=i+1;                     // 下一段開始
+            start=i+1;                     // 下一段開始的位子
         }
     }
     return answer;
