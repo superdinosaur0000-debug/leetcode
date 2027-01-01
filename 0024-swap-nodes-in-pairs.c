@@ -3,7 +3,7 @@
 struct ListNode* swapPairs(struct ListNode* head){
     struct ListNode du; //假的節點,放在head之之前
     du.next=head;
-    struct ListNode *prev=&du;//prev是 這對的前個節點???,a和b是要交換的兩個
+    struct ListNode *prev=&du;//prev是 這對的前個節點,a和b是要交換的兩個
     while(prev->next!=NULL && prev->next->next!=NULL){ //後面還有兩個才換因為剩一個就不用改
         struct ListNode *a=prev->next; //這對第1個
          struct ListNode *b=a->next;//這對第2個
