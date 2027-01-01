@@ -6,7 +6,7 @@ int maxArea(int *height,int heightSize) {       // 整個陣列,陣列長度
 
     while(l<r){                       
         int h=height[l]<height[r]?height[l]:height[r];     // 取較短的當水位            
-        int area=(r-l)*h;           // 面積 = 寬 × 矮邊高度
+        int area=(r-l)*h;//面積= 寬 ×矮邊高度
         if(area>max)max=area;            
         if(height[l]<height[r]){        // 一律只改比較矮的那邊(一樣時False所以改右邊)
             l++;
